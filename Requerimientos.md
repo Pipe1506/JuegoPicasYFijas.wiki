@@ -1,0 +1,10 @@
+| Codigo            | Descripción                              | Rol           | Usuario Funcional          |
+| ---------------------- | ----------------------------------- | ------------- | -------------------------- |
+| RQ-01  | Como usuario quiero registrarme en el sistema ingresando un nombre o seudónimo único y seleccionar un avatar, para poder personalizar mi perfil dentro del juego.   | @Usuario | @Vinnikam          |
+| RQ-02 | Como usuario quiero que el sistema valide que el nombre de usuario no esté repetido, para evitar duplicidad de registros y garantizar la identificación única de cada jugador. | @Usuario |          @Vinnikam |
+| RQ-03 | Como usuario quiero iniciar una partida donde el sistema genere un número aleatorio de 4 dígitos sin repetir cifras, para poder comenzar el juego. | @Usuario | @Vinnikam          |
+| RQ-04 | Como usuario quiero ingresar intentos ilimitados para adivinar el número secreto, para poder jugar sin restricciones hasta acertar. | @Usuario | @Vinnikam          |
+| RQ-05 | Como usuario quiero que después de cada intento el sistema me muestre la cantidad de picas (número correcto en posición incorrecta) y fijas (número correcto en posición correcta), para mejorar mi estrategia en el juego. | @Usuario | @Vinnikam           |
+| RQ-06 | Como usuario quiero visualizar un historial de mis intentos realizados durante la partida, para llevar seguimiento de mis jugadas. | @Usuario | @Vinnikam           |
+| RQ-07 | Como usuario quiero que el sistema registre mi desempeño incluyendo nombre, número de intentos y tiempo al finalizar la partida, para que pueda ser evaluado en el ranking. | @Usuario | @Vinnikam           |
+| RQ-08 | Como usuario quiero ver un ranking de jugadores donde se ordenen por menor tiempo y, en caso de empate, por menor número de intentos, para comparar mi desempeño con otros jugadores. | @Usuario | @Vinnikam           |
